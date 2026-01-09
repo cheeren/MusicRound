@@ -1,0 +1,19 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+.cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Intermediate data files (can be regenerated)
+data/billboard_raw.json
+data/songs_unique.json
+
+# Keep songs_with_spotify.json - this is the final database used by frontend
